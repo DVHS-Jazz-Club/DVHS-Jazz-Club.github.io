@@ -8,7 +8,6 @@ const Contact = memo(({ officers }) => {
     // Extract officer data for better maintainability
     const officerData = useMemo(() => [
         { title: 'Vice President', name: officers.vicePresident },
-        { title: 'Conductor', name: officers.conductor },
         { title: 'Secretary', name: officers.secretary },
         { title: 'Treasurer', name: officers.treasurer },
         { title: 'PR Officer', name: officers.prOfficer }
@@ -29,7 +28,7 @@ const Contact = memo(({ officers }) => {
         {
             icon: 'fas fa-map-marker-alt',
             title: 'Meetings',
-            content: 'Fridays at Lunch, P124 (Band Room)'
+            content: 'Wednesdays after school & Thursday Student Support, P124 (Band Room)'
         },
         {
             icon: 'fas fa-user-tie',

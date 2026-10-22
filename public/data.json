@@ -49,12 +49,11 @@
     }
   ],
   "officers": {
-    "president": "Samarth Rao",
-    "vicePresident": "Iris",
-    "conductor": "Mia",
-    "secretary": "Robert",
-    "treasurer": "Marlon",
-    "prOfficer": "Vishnu",
+    "president": "Iris Chen",
+    "vicePresident": "Vishnu Jallu",
+    "secretary": "Cyrus Chu",
+    "treasurer": "Aarav Sharma",
+    "prOfficer": "Zachary Cheng",
     "facultyAdvisor": "Teri Musiel"
   },
   "performances": {
@@ -91,18 +90,62 @@
         "day": "24",
         "month": "JAN",
         "year": "2026",
-        "title": "Blue Pearl",
-        "time": "6:00 PM - 10:00 PM",
-        "location": "TBD",
-        "description": "Join us for an evening of jazz at Blue Pearl. More details to be announced.",
+        "title": "Blue Pearl 2026",
+        "time": "7:00 PM - 9:30 PM",
+        "location": "DVHS",
+        "description": "Jazz Club played \"Feeling Good\" by Michael Bublé at 8:35 PM, right after the jazz band's third set.",
         "tags": [
           "Major Event",
+          "All Welcome"
+        ],
+        "media": [
+          "https://www.youtube.com/embed/VAZsDQgFHqM"
+        ]
+      },
+      {
+        "day": "23",
+        "month": "OCT",
+        "year": "2026",
+        "title": "Wellness Center Lunch Performance",
+        "time": "Lunch",
+        "location": "In front of the DVHS Wellness Center",
+        "description": "Our first performance of the year! We'll be playing Strasbourg/St. Denis, Tenor Madness, and Take the A Train.",
+        "tags": [
+          "School Event",
           "All Welcome"
         ],
         "media": []
       }
     ],
     "past": [
+      {
+        "day": "18",
+        "month": "MAY",
+        "year": "2026",
+        "title": "Bandquet 2026",
+        "time": "Evening",
+        "location": "DVHS",
+        "description": "Live music for musical chairs at the annual bandquet, featuring Copacabana, From the Start, and Pink Panther.",
+        "tags": [
+          "School Event",
+          "Bandquet"
+        ],
+        "media": []
+      },
+      {
+        "day": "29",
+        "month": "APR",
+        "year": "2026",
+        "title": "Lunch Performance",
+        "time": "Lunch",
+        "location": "DVHS",
+        "description": "Lunchtime jazz performance for the DVHS community.",
+        "tags": [
+          "School Event",
+          "All Welcome"
+        ],
+        "media": []
+      },
       {
         "day": "20",
         "month": "MAY",

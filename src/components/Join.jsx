@@ -16,7 +16,7 @@ const Join = memo(() => {
         {
             icon: 'fas fa-calendar',
             title: 'Meeting Times (School Year)',
-            content: 'Every Wednesday, after school<br />Location: P124 (Band Room)'
+            content: 'Every Wednesday, after school<br />Thursdays during Student Support (sign up for Musiel or Gibson)<br />Location: P124 (Band Room)'
         },
         {
             icon: 'fas fa-sun',
